@@ -1,0 +1,9 @@
+actions_log.jsonl
+__pycache__/
+*.pyc
+*.lock
+.alcovia-*
+.venv/
+.ruff_cache/
+.pytest_cache/
+.env
